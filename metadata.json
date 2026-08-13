@@ -1,0 +1,6 @@
+{
+  "name": "NetTunnel",
+  "description": "Advanced HTTP Custom & SSH Tunnel VPN client with WebSocket, SSL/TLS, and custom payload support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
